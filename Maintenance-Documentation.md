@@ -1,6 +1,6 @@
 ## App Installation Instructions
 
-See the README for full installation instructions and requirements. The most pertinent information (in regards to installation instructions for a non-developer) is repeated below.
+See the [README](https://github.com/mVax-app/mVax/blob/master/README.md) for full installation instructions and requirements. The most pertinent information (in regards to installation instructions for a non-developer) is repeated below.
 
 #### Target device requirements
  
