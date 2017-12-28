@@ -4,7 +4,7 @@
 * **QA**: Use for running automated tests
 * **prod**: Use for real user data (should **never** be used for development or testing)
 
-To access build variants, in the Android Studio menu bar, select View &larr; Tool Windows &larr Build Variants.
+To access build variants, in the Android Studio menu bar, select View &rarr; Tool Windows &rarr; Build Variants.
 
 You should use the debug variants of each flavor when testing, but you can test with release as well to make sure minify works. Prod release is currently unsigned and will not compile.
 
