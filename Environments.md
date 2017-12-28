@@ -8,7 +8,7 @@ To access build variants, in the Android Studio menu bar, select View &rarr; Too
 
 You should use the debug variants of each flavor when testing, but you can test with release as well to make sure minify works. Prod release is currently unsigned and will not compile.
 
-**Sometimes when switching between build variants or product flavors, Android Studio will tell you that the app installation failed when you try to compile and run. This is normal--you only need to compile and run again to overwrite the signature of the existing app and run mVax.**
+**Sometimes when switching between build variants or product flavors, Android Studio will tell you that the app installation failed when you try to compile and run. This is normal&mdash;you only need to compile and run again to overwrite the signature of the existing app and run mVax.**
 
 
 ## Login information
