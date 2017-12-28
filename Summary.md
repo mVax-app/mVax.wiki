@@ -11,7 +11,7 @@
 
 ## Global Health Team
 * Linh Bui
-
+* Kate Watkins
 
 ## Overview
 Despite a national routine immunization program in Honduras, children in resource-limited settings, such as Roatán, remain susceptible to preventable infections due to delays in, refusal to accept, or lack of access to vaccinations. In Honduras, the current vaccination record system is paper-based, a problem that our project will address. Their national routine immunization program needs strategies to rapidly identify and reach under-immunized or unimmunized children. This includes development of robust data systems that collect and manage vaccination data for tracking, record-keeping, and resource-allocation. Furthermore, there is a component to vaccinations that is contingent on proper timing. A large problem for local physicians in the target region is managing the disparate vaccination schedules of all of their child patients.
