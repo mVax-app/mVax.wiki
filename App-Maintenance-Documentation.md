@@ -1,5 +1,3 @@
-# App Maintenance Documentation
-
 ## App Installation Instructions
 
 See the README and release notes for full installation instructions and requirements. The most pertinent information (in regards to installation instructions for a non-developer) is repeated below.
