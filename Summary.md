@@ -1,6 +1,6 @@
 ## Team Leaders
-* Lavanya Vasudevan, M.D.
-* Dennis Clements, Ph.D.
+* Lavanya Vasudevan, Ph.D.
+* Dennis Clements, M.D.
 * Richard Lucic
 
 ## Development Team
