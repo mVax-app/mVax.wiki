@@ -19,18 +19,20 @@ Currently, we envision the mobile application as being a supplement to the curre
 ## Technical recommendation
 The client and team have agreed to implement the product as an Android application since Android smartphones are widely available throughout Honduras compared to the iOS platform. Furthermore, a mobile application will ensure that clinicians can continue to use the product even during periods of power loss. Android natively supports internationalization of strings; this is how we plan to implement internationalization. We currently anticipate the need for a hosted database, which will incur expenses that may ultimately need to be paid by Clínica Esperanza after initial development. We will be providing the physical hardware through the Duke Global Health Institute, so the hardware costs will be small or nonexistent for Clínica Esperanza, though future hardware replacement may incur a cost for the clinic.
 
-## Faculty leaders
+## Bass Connections team
+
+#### Faculty leaders
 * Lavanya Vasudevan, Ph.D.
 * Dennis Clements, M.D.
 * Robert Duvall
 * Richard Lucic
 
-## Development team
+#### Development team
 * Robert Steilberg
 * Matthew Tribby
 * Alison Huang
 * Steven Yang
 
-## Global health team
+#### Global health team
 * Linh Bui
 * Kate Watkins
