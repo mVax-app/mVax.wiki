@@ -1,4 +1,4 @@
-## App Installation Instructions
+## App installation instructions
 
 See the [README](https://github.com/mVax-app/mVax/blob/master/README.md) for full installation instructions and requirements. The most pertinent information (in regards to installation instructions for a non-developer) is repeated below.
 
@@ -85,10 +85,10 @@ You should use the debug variants of each flavor when testing, but you can test 
 No accounts have been set up at this time.
 
 
-## Key Stores
+## Key stores
 
-### Development Key Store
+### Development key store
 * Path: `keystores/development_key_store`
-* Key Store password: &J9sclinica
-* Key Alias: Development Key Store
+* Key store password: &J9sclinica
+* Key alias: Development Key Store
 * Key password: &J9sesperanza
