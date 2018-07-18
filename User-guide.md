@@ -38,7 +38,7 @@
 
 #### Signing out
 
-Admin privileges
+## Administrator privileges
 
 #### Approving users
 
