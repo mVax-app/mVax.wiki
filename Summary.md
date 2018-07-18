@@ -1,22 +1,23 @@
-## Team Leaders
+## Faculty leaders
 * Lavanya Vasudevan, Ph.D.
 * Dennis Clements, M.D.
+* Robert Duvall
 * Richard Lucic
 
-## Development Team
-* Alison Huang
-* Matthew Tribby
+## Development team
 * Robert Steilberg
+* Matthew Tribby
+* Alison Huang
 * Steven Yang
 
-## Global Health Team
+## Global health team
 * Linh Bui
 * Kate Watkins
 
 ## Overview
 Despite a national routine immunization program in Honduras, children in resource-limited settings, such as Roatán, remain susceptible to preventable infections due to delays in, refusal to accept, or lack of access to vaccinations. In Honduras, the current vaccination record system is paper-based, a problem that our project will address. Their national routine immunization program needs strategies to rapidly identify and reach under-immunized or unimmunized children. This includes development of robust data systems that collect and manage vaccination data for tracking, record-keeping, and resource-allocation. Furthermore, there is a component to vaccinations that is contingent on proper timing. A large problem for local physicians in the target region is managing the disparate vaccination schedules of all of their child patients.
 
-## Target Users
+## Target users
 This project aims to serve Clínica Esperanza, a low-cost provider of medical services in Roatán, Honduras, that is primarily funded through outside donations. Patients can receive services from the walk-in medical clinic, women’s health center, pediatrics inpatient hospital, and adult/pediatrics dental clinics, with support from a laboratory and pharmacy. The clinic also provides outreach and community health education programs. Ideally, clinicians who work with Clínica Esperanza will be able to use mVax to record immunization events for patients of the clinic. The project will furthermore benefit the Offices of the Secretariat of Health in Roatán.
 
 ## Value
@@ -31,5 +32,5 @@ We envision that clinicians will be able to input pertinent information about th
 
 Currently, we envision the mobile application as being a supplement to the current immunization workflow rather than a replacement, which will come after extensive onsite testing. Thus, existing immunization records will not be imported into the database at this time.
 
-## Technical Recommendation
+## Technical recommendation
 The client and team have agreed to implement the product as an Android application since Android smartphones are widely available throughout Honduras compared to the iOS platform. Furthermore, a mobile application will ensure that clinicians can continue to use the product even during periods of power loss. Android natively supports internationalization of strings; this is how we plan to implement internationalization. We currently anticipate the need for a hosted database, which will incur expenses that may ultimately need to be paid by Clínica Esperanza after initial development. We will be providing the physical hardware through the Duke Global Health Institute, so the hardware costs will be small or nonexistent for Clínica Esperanza, though future hardware replacement may incur a cost for the clinic.
