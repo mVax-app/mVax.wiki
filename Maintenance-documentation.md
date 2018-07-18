@@ -62,7 +62,7 @@ You should use the debug variants of each flavor when testing, but you can test 
 * Password: devadmin1
 
 #### Donald Brown
-* **Role: Reader**
+* **Role: User**
 * Username: devreader@mvax.com
 * Password: devreader1
 
@@ -75,7 +75,7 @@ You should use the debug variants of each flavor when testing, but you can test 
 * Password: qaadmin1
 
 #### Donald Brown
-* **Role: Reader**
+* **Role: User**
 * Username: qareader@mvax.com
 * Password: qareader1
 
@@ -87,7 +87,7 @@ No accounts have been set up at this time.
 
 ## Key stores
 
-### Development key store
+#### Development key store
 * Path: `keystores/development_key_store`
 * Key store password: &J9sclinica
 * Key alias: Development Key Store
