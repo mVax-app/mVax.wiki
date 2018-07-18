@@ -1,1 +1,1 @@
-Welcome to the mVax wiki!
+Welcome to the mVax wiki.
