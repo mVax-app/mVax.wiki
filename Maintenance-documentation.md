@@ -10,7 +10,7 @@ See the [README](https://github.com/mVax-app/mVax/blob/master/README.md) for ful
  
  **Minimum SDK**: Android 7.0 Nougat, Android API level 24
  
- **Target and Compile SDK**: Android 8.0 Oreo, Android API level 26
+ **Target and compile SDK**: Android 8.0 Oreo, Android API level 26
  
 mVax can run on any Android device running at least Android 7.0 Nougat with Android API level 24 or greater. However, mVax has only been tested on the 8-inch Samsung Galaxy Tab S3 running Android 7.0 Nougat with Android API level 24, since this is the device with which it will be deployed at Clínica Esperanza.
 
@@ -20,7 +20,7 @@ These instructions assume you have access to a pre-built and pre-signed mVax APK
 
 Ensure that "Unknown sources" are enabled in the target device's security settings so that apps can be installed from sources other than the Play Store. Once this has been checked, the APK need only be downloaded to the Android device via an email or other medium, and installed by opening the APK file.
 
-## Modifying the Firebase instance
+## Modify the Firebase instance
 
 To change which Firebase instance mVax points to, one need only generate a new `google-services.json` file from the desired Firebase project and place it in the repository corresponding to the correct environment. For example, supposed you want to change which Firebase instance `dev` points to:
 
