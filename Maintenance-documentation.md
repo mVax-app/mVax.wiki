@@ -6,13 +6,13 @@ See the [README](https://github.com/mVax-app/mVax/blob/master/README.md) for ful
  
  mVax is an Android application only supported by devices that run the Android operating system.
  
- mVax is currently optimized for an 8-inch screen, specifically that of the Samsung Galaxy Tab S2. The application supports both portrait and landscape mode. Running mVax on other Android devices may result in unintended consequences or cause unknown graphical errors.
+ mVax is currently optimized for an 8-inch screen, specifically that of the Samsung Galaxy Tab S3. The application supports both portrait and landscape mode. Running mVax on other Android devices may result in unintended consequences or cause unknown graphical errors.
  
- **Minimum SDK**: Android 7.0 Nougat, Android API Level 24
+ **Minimum SDK**: Android 7.0 Nougat, Android API level 24
  
- **Target and Compile SDK**: Android 8.0 Oreo, Android API Level 26
+ **Target and Compile SDK**: Android 8.0 Oreo, Android API level 26
  
- mVax can run on any Android device running at least Android 7.0 Nougat with Android API Level 24 or greater. However, mVax has only been tested on the 8-inch Samsung Galaxy Tab S2 running Android 7.0 Nougat with Android API level 24, since this is the device with which it will be deployed at Clínica Esperanza.
+mVax can run on any Android device running at least Android 7.0 Nougat with Android API level 24 or greater. However, mVax has only been tested on the 8-inch Samsung Galaxy Tab S3 running Android 7.0 Nougat with Android API level 24, since this is the device with which it will be deployed at Clínica Esperanza.
 
 #### Installation instructions (for non-developers)
 
