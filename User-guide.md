@@ -4,7 +4,7 @@
 
 #### Logging in
 
-#### Reseting your password
+#### Resetting your password
 
 #### Requesting an account
 
